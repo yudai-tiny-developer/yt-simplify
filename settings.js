@@ -35,30 +35,9 @@ export function createToggle(cell_class, toggle_class, label_class, key, checked
     return div;
 }
 
-export function createNumberStepInput(cell_class, input_class, key, value, defaultValue, minValue, maxValue, stepValue, limitValue) {
-    const div = document.createElement('div');
-    div.classList.add(cell_class);
-
-    const input = document.createElement('input');
-    input.id = key;
-    input.classList.add(input_class);
-    input.type = 'number';
-    input.value = limitValue(value, defaultValue, minValue, maxValue, stepValue);
-    input.setAttribute('defaultValue', defaultValue);
-    input.min = minValue;
-    input.max = maxValue;
-    input.step = stepValue;
-    input.addEventListener('change', () => {
-        chrome.storage.local.set({ [key]: limitValue(input.value, defaultValue, minValue, maxValue, stepValue) });
-    });
-    div.appendChild(input);
-
-    return div;
-}
-
 let state = {};
 
-export function registerResetButton(reset_button, progress_div, progress_class, done_class, toggle_class, input_class, progress) {
+export function registerResetButton(reset_button, progress_div, progress_class, done_class, toggle_class, progress) {
     reset_button.addEventListener('mousedown', () => progress.startProgress(progress_div, progress_class, done_class, state));
     reset_button.addEventListener('touchstart', () => progress.startProgress(progress_div, progress_class, done_class, state));
 
@@ -72,20 +51,16 @@ export function registerResetButton(reset_button, progress_div, progress_class, 
     });
     reset_button.addEventListener('touchcancel', () => progress.endProgress(progress_div, progress_class, done_class, state));
 
-    reset_button.addEventListener('mouseup', () => progress.endProgress(progress_div, progress_class, done_class, state, resetSettings, { toggle_class, input_class }));
+    reset_button.addEventListener('mouseup', () => progress.endProgress(progress_div, progress_class, done_class, state, resetSettings, { toggle_class }));
     reset_button.addEventListener('touchend', event => {
         event.preventDefault();
-        progress.endProgress(progress_div, progress_class, done_class, state, resetSettings, { toggle_class, input_class });
+        progress.endProgress(progress_div, progress_class, done_class, state, resetSettings, { toggle_class });
     });
 }
 
 function resetSettings(args) {
     for (const input of document.querySelectorAll('input.' + args.toggle_class)) {
         input.checked = input.getAttribute('defaultValue') === 'true';
-    }
-
-    for (const input of document.querySelectorAll('input.' + args.input_class)) {
-        input.value = input.getAttribute('defaultValue');
     }
 
     chrome.storage.local.clear();

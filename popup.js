@@ -13,7 +13,6 @@ function main(common, settings, progress, data) {
     const cell_class = 'cell';
     const toggle_class = 'toggle';
     const label_class = 'switch';
-    const input_class = 'rate';
     const progress_class = 'progress';
     const done_class = 'done';
 
@@ -206,5 +205,5 @@ function main(common, settings, progress, data) {
         container6.appendChild(row);
     }
 
-    settings.registerResetButton(reset_button, progress_div, progress_class, done_class, toggle_class, input_class, progress);
+    settings.registerResetButton(reset_button, progress_div, progress_class, done_class, toggle_class, progress);
 }

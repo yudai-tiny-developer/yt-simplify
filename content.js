@@ -43,10 +43,6 @@ function main(common) {
             document.documentElement.style.setProperty('--yt-simplify-settings-visibility', common.value(data.settings_enabled, common.default_settings_enabled) ? 'unset' : 'hidden');
             document.documentElement.style.setProperty('--yt-simplify-settings-pointer-events', common.value(data.settings_enabled, common.default_settings_enabled) ? 'unset' : 'none');
 
-            document.documentElement.style.setProperty('--yt-simplify-miniplayer-display', common.value(data.miniplayer_enabled, common.default_miniplayer_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-miniplayer-visibility', common.value(data.miniplayer_enabled, common.default_miniplayer_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-miniplayer-pointer-events', common.value(data.miniplayer_enabled, common.default_miniplayer_enabled) ? 'unset' : 'none');
-
             document.documentElement.style.setProperty('--yt-simplify-pip-display', common.value(data.pip_enabled, common.default_pip_enabled) ? 'block' : 'none');
             document.documentElement.style.setProperty('--yt-simplify-pip-visibility', common.value(data.pip_enabled, common.default_pip_enabled) ? 'unset' : 'hidden');
             document.documentElement.style.setProperty('--yt-simplify-pip-pointer-events', common.value(data.pip_enabled, common.default_pip_enabled) ? 'unset' : 'none');
@@ -116,25 +112,9 @@ function main(common) {
             document.documentElement.style.setProperty('--yt-simplify-sidebar-subscriptions-section-visibility', common.value(data.sidebar_subscriptions_section_enabled, common.default_sidebar_subscriptions_section_enabled) ? 'unset' : 'hidden');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-subscriptions-section-pointer-events', common.value(data.sidebar_subscriptions_section_enabled, common.default_sidebar_subscriptions_section_enabled) ? 'unset' : 'none');
 
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-subscriptions-display', common.value(data.sidebar_subscriptions_enabled, common.default_sidebar_subscriptions_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-subscriptions-visibility', common.value(data.sidebar_subscriptions_enabled, common.default_sidebar_subscriptions_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-subscriptions-pointer-events', common.value(data.sidebar_subscriptions_enabled, common.default_sidebar_subscriptions_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-subscriptions-channels-display', common.value(data.sidebar_subscriptions_channels_enabled, common.default_sidebar_subscriptions_channels_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-subscriptions-channels-visibility', common.value(data.sidebar_subscriptions_channels_enabled, common.default_sidebar_subscriptions_channels_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-subscriptions-channels-pointer-events', common.value(data.sidebar_subscriptions_channels_enabled, common.default_sidebar_subscriptions_channels_enabled) ? 'unset' : 'none');
-
             document.documentElement.style.setProperty('--yt-simplify-sidebar-library-section-display', common.value(data.sidebar_library_section_enabled, common.default_sidebar_library_section_enabled) ? 'block' : 'none');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-library-section-visibility', common.value(data.sidebar_library_section_enabled, common.default_sidebar_library_section_enabled) ? 'unset' : 'hidden');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-library-section-pointer-events', common.value(data.sidebar_library_section_enabled, common.default_sidebar_library_section_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-library-display', common.value(data.sidebar_library_enabled, common.default_sidebar_library_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-library-visibility', common.value(data.sidebar_library_enabled, common.default_sidebar_library_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-library-pointer-events', common.value(data.sidebar_library_enabled, common.default_sidebar_library_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-channel-display', common.value(data.sidebar_channel_enabled, common.default_sidebar_channel_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-channel-visibility', common.value(data.sidebar_channel_enabled, common.default_sidebar_channel_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-channel-pointer-events', common.value(data.sidebar_channel_enabled, common.default_sidebar_channel_enabled) ? 'unset' : 'none');
 
             document.documentElement.style.setProperty('--yt-simplify-sidebar-history-display', common.value(data.sidebar_history_enabled, common.default_sidebar_history_enabled) ? 'block' : 'none');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-history-visibility', common.value(data.sidebar_history_enabled, common.default_sidebar_history_enabled) ? 'unset' : 'hidden');
@@ -148,49 +128,9 @@ function main(common) {
             document.documentElement.style.setProperty('--yt-simplify-sidebar-watch-later-visibility', common.value(data.sidebar_watch_later_enabled, common.default_sidebar_watch_later_enabled) ? 'unset' : 'hidden');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-watch-later-pointer-events', common.value(data.sidebar_watch_later_enabled, common.default_sidebar_watch_later_enabled) ? 'unset' : 'none');
 
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-liked-videos-display', common.value(data.sidebar_liked_videos_enabled, common.default_sidebar_liked_videos_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-liked-videos-visibility', common.value(data.sidebar_liked_videos_enabled, common.default_sidebar_liked_videos_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-liked-videos-pointer-events', common.value(data.sidebar_liked_videos_enabled, common.default_sidebar_liked_videos_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-your-videos-display', common.value(data.sidebar_your_videos_enabled, common.default_sidebar_your_videos_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-your-videos-visibility', common.value(data.sidebar_your_videos_enabled, common.default_sidebar_your_videos_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-your-videos-pointer-events', common.value(data.sidebar_your_videos_enabled, common.default_sidebar_your_videos_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-downloads-display', common.value(data.sidebar_downloads_enabled, common.default_sidebar_downloads_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-downloads-visibility', common.value(data.sidebar_downloads_enabled, common.default_sidebar_downloads_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-downloads-pointer-events', common.value(data.sidebar_downloads_enabled, common.default_sidebar_downloads_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-podcasts-display', common.value(data.sidebar_podcasts_enabled, common.default_sidebar_podcasts_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-podcasts-visibility', common.value(data.sidebar_podcasts_enabled, common.default_sidebar_podcasts_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-podcasts-pointer-events', common.value(data.sidebar_podcasts_enabled, common.default_sidebar_podcasts_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-clips-display', common.value(data.sidebar_clips_enabled, common.default_sidebar_clips_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-clips-visibility', common.value(data.sidebar_clips_enabled, common.default_sidebar_clips_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-clips-pointer-events', common.value(data.sidebar_clips_enabled, common.default_sidebar_clips_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-explore-section-display', common.value(data.sidebar_explore_section_enabled, common.default_sidebar_explore_section_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-explore-section-visibility', common.value(data.sidebar_explore_section_enabled, common.default_sidebar_explore_section_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-explore-section-pointer-events', common.value(data.sidebar_explore_section_enabled, common.default_sidebar_explore_section_enabled) ? 'unset' : 'none');
-
             document.documentElement.style.setProperty('--yt-simplify-sidebar-more-from-youtube-section-display', common.value(data.sidebar_more_from_youtube_section_enabled, common.default_sidebar_more_from_youtube_section_enabled) ? 'block' : 'none');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-more-from-youtube-section-visibility', common.value(data.sidebar_more_from_youtube_section_enabled, common.default_sidebar_more_from_youtube_section_enabled) ? 'unset' : 'hidden');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-more-from-youtube-section-pointer-events', common.value(data.sidebar_more_from_youtube_section_enabled, common.default_sidebar_more_from_youtube_section_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-premium-display', common.value(data.sidebar_youtube_premium_enabled, common.default_sidebar_youtube_premium_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-premium-visibility', common.value(data.sidebar_youtube_premium_enabled, common.default_sidebar_youtube_premium_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-premium-pointer-events', common.value(data.sidebar_youtube_premium_enabled, common.default_sidebar_youtube_premium_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-music-display', common.value(data.sidebar_youtube_music_enabled, common.default_sidebar_youtube_music_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-music-visibility', common.value(data.sidebar_youtube_music_enabled, common.default_sidebar_youtube_music_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-music-pointer-events', common.value(data.sidebar_youtube_music_enabled, common.default_sidebar_youtube_music_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-kids-display', common.value(data.sidebar_youtube_kids_enabled, common.default_sidebar_youtube_kids_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-kids-visibility', common.value(data.sidebar_youtube_kids_enabled, common.default_sidebar_youtube_kids_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-youtube-kids-pointer-events', common.value(data.sidebar_youtube_kids_enabled, common.default_sidebar_youtube_kids_enabled) ? 'unset' : 'none');
-
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-report-history-display', common.value(data.sidebar_report_history_enabled, common.default_sidebar_report_history_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-report-history-visibility', common.value(data.sidebar_report_history_enabled, common.default_sidebar_report_history_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-report-history-pointer-events', common.value(data.sidebar_report_history_enabled, common.default_sidebar_report_history_enabled) ? 'unset' : 'none');
 
             document.documentElement.style.setProperty('--yt-simplify-sidebar-about-display', common.value(data.sidebar_about_enabled, common.default_sidebar_about_enabled) ? 'block' : 'none');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-about-visibility', common.value(data.sidebar_about_enabled, common.default_sidebar_about_enabled) ? 'unset' : 'hidden');

@@ -91,11 +91,6 @@ input.toggle:checked+label.switch:after {
     line-height: 20px;
 }
 
-input.rate {
-    padding: 8px;
-    width: 60px;
-}
-
 div#reset_container {
     display: flex;
     justify-content: flex-end;
