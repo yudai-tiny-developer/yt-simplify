@@ -13,7 +13,6 @@ function main(common, settings, progress, data) {
     const cell_class = 'cell';
     const toggle_class = 'toggle';
     const label_class = 'switch';
-    const input_class = 'rate';
     const progress_class = 'progress';
     const done_class = 'done';
 
@@ -149,11 +148,6 @@ function main(common, settings, progress, data) {
     // Home & Shorts Section
     {
         const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_home_shorts_section));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_home_shorts_section_enabled', data.sidebar_home_shorts_section_enabled, common.default_sidebar_home_shorts_section_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
         row.appendChild(settings.createLabel(cell_class, common.label.sidebar_home));
         row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_home_enabled', data.sidebar_home_enabled, common.default_sidebar_home_enabled, common.value));
         container6.appendChild(row);
@@ -164,39 +158,11 @@ function main(common, settings, progress, data) {
         container6.appendChild(row);
     }
 
-    // Subscriptions Section
-    {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_subscriptions_section));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_subscriptions_section_enabled', data.sidebar_subscriptions_section_enabled, common.default_sidebar_subscriptions_section_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_subscriptions));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_subscriptions_enabled', data.sidebar_subscriptions_enabled, common.default_sidebar_subscriptions_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_subscriptions_channels));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_subscriptions_channels_enabled', data.sidebar_subscriptions_channels_enabled, common.default_sidebar_subscriptions_channels_enabled, common.value));
-        container6.appendChild(row);
-    }
-
     // Library Section
     {
         const row = settings.createRow(row_class);
         row.appendChild(settings.createLabel(cell_class, common.label.sidebar_library_section));
         row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_library_section_enabled', data.sidebar_library_section_enabled, common.default_sidebar_library_section_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_library));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_library_enabled', data.sidebar_library_enabled, common.default_sidebar_library_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_channel));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_channel_enabled', data.sidebar_channel_enabled, common.default_sidebar_channel_enabled, common.value));
         container6.appendChild(row);
     } {
         const row = settings.createRow(row_class);
@@ -213,38 +179,13 @@ function main(common, settings, progress, data) {
         row.appendChild(settings.createLabel(cell_class, common.label.sidebar_watch_later));
         row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_watch_later_enabled', data.sidebar_watch_later_enabled, common.default_sidebar_watch_later_enabled, common.value));
         container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_liked_videos));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_liked_videos_enabled', data.sidebar_liked_videos_enabled, common.default_sidebar_liked_videos_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_your_videos));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_your_videos_enabled', data.sidebar_your_videos_enabled, common.default_sidebar_your_videos_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_downloads));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_downloads_enabled', data.sidebar_downloads_enabled, common.default_sidebar_downloads_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_podcasts));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_podcasts_enabled', data.sidebar_podcasts_enabled, common.default_sidebar_podcasts_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_clips));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_clips_enabled', data.sidebar_clips_enabled, common.default_sidebar_clips_enabled, common.value));
-        container6.appendChild(row);
     }
 
-    // Explore Section
+    // Subscriptions Section
     {
         const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_explore_section));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_explore_section_enabled', data.sidebar_explore_section_enabled, common.default_sidebar_explore_section_enabled, common.value));
+        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_subscriptions_section));
+        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_subscriptions_section_enabled', data.sidebar_subscriptions_section_enabled, common.default_sidebar_subscriptions_section_enabled, common.value));
         container6.appendChild(row);
     }
 
@@ -254,30 +195,9 @@ function main(common, settings, progress, data) {
         row.appendChild(settings.createLabel(cell_class, common.label.sidebar_more_from_youtube_section));
         row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_more_from_youtube_section_enabled', data.sidebar_more_from_youtube_section_enabled, common.default_sidebar_more_from_youtube_section_enabled, common.value));
         container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_youtube_premium));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_youtube_premium_enabled', data.sidebar_youtube_premium_enabled, common.default_sidebar_youtube_premium_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_youtube_music));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_youtube_music_enabled', data.sidebar_youtube_music_enabled, common.default_sidebar_youtube_music_enabled, common.value));
-        container6.appendChild(row);
-    } {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_youtube_kids));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_youtube_kids_enabled', data.sidebar_youtube_kids_enabled, common.default_sidebar_youtube_kids_enabled, common.value));
-        container6.appendChild(row);
     }
 
-    {
-        const row = settings.createRow(row_class);
-        row.appendChild(settings.createLabel(cell_class, common.label.sidebar_report_history));
-        row.appendChild(settings.createToggle(cell_class, toggle_class, label_class, 'sidebar_report_history_enabled', data.sidebar_report_history_enabled, common.default_sidebar_report_history_enabled, common.value));
-        container6.appendChild(row);
-    }
-
+    // Others
     {
         const row = settings.createRow(row_class);
         row.appendChild(settings.createLabel(cell_class, common.label.sidebar_about));
@@ -285,5 +205,5 @@ function main(common, settings, progress, data) {
         container6.appendChild(row);
     }
 
-    settings.registerResetButton(reset_button, progress_div, progress_class, done_class, toggle_class, input_class, progress);
+    settings.registerResetButton(reset_button, progress_div, progress_class, done_class, toggle_class, progress);
 }

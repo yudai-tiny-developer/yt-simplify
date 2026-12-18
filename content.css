@@ -31,10 +31,6 @@
     --yt-simplify-subtitles-visibility: hidden;
     --yt-simplify-subtitles-pointer-events: none;
 
-    --yt-simplify-miniplayer-display: none;
-    --yt-simplify-miniplayer-visibility: hidden;
-    --yt-simplify-miniplayer-pointer-events: none;
-
     --yt-simplify-pip-display: none;
     --yt-simplify-pip-visibility: hidden;
     --yt-simplify-pip-pointer-events: none;
@@ -107,25 +103,9 @@
     --yt-simplify-sidebar-subscriptions-section-visibility: hidden;
     --yt-simplify-sidebar-subscriptions-section-pointer-events: none;
 
-    --yt-simplify-sidebar-subscriptions-display: none;
-    --yt-simplify-sidebar-subscriptions-visibility: hidden;
-    --yt-simplify-sidebar-subscriptions-pointer-events: none;
-
-    --yt-simplify-sidebar-subscriptions-channels-display: none;
-    --yt-simplify-sidebar-subscriptions-channels-visibility: hidden;
-    --yt-simplify-sidebar-subscriptions-channels-pointer-events: none;
-
     --yt-simplify-sidebar-library-section-display: none;
     --yt-simplify-sidebar-library-section-visibility: hidden;
     --yt-simplify-sidebar-library-section-pointer-events: none;
-
-    --yt-simplify-sidebar-library-display: none;
-    --yt-simplify-sidebar-library-visibility: hidden;
-    --yt-simplify-sidebar-library-pointer-events: none;
-
-    --yt-simplify-sidebar-channel-display: none;
-    --yt-simplify-sidebar-channel-visibility: hidden;
-    --yt-simplify-sidebar-channel-pointer-events: none;
 
     --yt-simplify-sidebar-history-display: none;
     --yt-simplify-sidebar-history-visibility: hidden;
@@ -139,49 +119,9 @@
     --yt-simplify-sidebar-watch-later-visibility: hidden;
     --yt-simplify-sidebar-watch-later-pointer-events: none;
 
-    --yt-simplify-sidebar-liked-videos-display: none;
-    --yt-simplify-sidebar-liked-videos-visibility: hidden;
-    --yt-simplify-sidebar-liked-videos-pointer-events: none;
-
-    --yt-simplify-sidebar-your-videos-display: none;
-    --yt-simplify-sidebar-your-videos-visibility: hidden;
-    --yt-simplify-sidebar-your-videos-pointer-events: none;
-
-    --yt-simplify-sidebar-downloads-display: none;
-    --yt-simplify-sidebar-downloads-visibility: hidden;
-    --yt-simplify-sidebar-downloads-pointer-events: none;
-
-    --yt-simplify-sidebar-podcasts-display: none;
-    --yt-simplify-sidebar-podcasts-visibility: hidden;
-    --yt-simplify-sidebar-podcasts-pointer-events: none;
-
-    --yt-simplify-sidebar-clips-display: none;
-    --yt-simplify-sidebar-clips-visibility: hidden;
-    --yt-simplify-sidebar-clips-pointer-events: none;
-
-    --yt-simplify-sidebar-explore-section-display: none;
-    --yt-simplify-sidebar-explore-section-visibility: hidden;
-    --yt-simplify-sidebar-explore-section-pointer-events: none;
-
     --yt-simplify-sidebar-more-from-youtube-section-display: none;
     --yt-simplify-sidebar-more-from-youtube-section-visibility: hidden;
     --yt-simplify-sidebar-more-from-youtube-section-pointer-events: none;
-
-    --yt-simplify-sidebar-youtube-premium-display: none;
-    --yt-simplify-sidebar-youtube-premium-visibility: hidden;
-    --yt-simplify-sidebar-youtube-premium-pointer-events: none;
-
-    --yt-simplify-sidebar-youtube-music-display: none;
-    --yt-simplify-sidebar-youtube-music-visibility: hidden;
-    --yt-simplify-sidebar-youtube-music-pointer-events: none;
-
-    --yt-simplify-sidebar-youtube-kids-display: none;
-    --yt-simplify-sidebar-youtube-kids-visibility: hidden;
-    --yt-simplify-sidebar-youtube-kids-pointer-events: none;
-
-    --yt-simplify-sidebar-report-history-display: none;
-    --yt-simplify-sidebar-report-history-visibility: hidden;
-    --yt-simplify-sidebar-report-history-pointer-events: none;
 
     --yt-simplify-sidebar-about-display: none;
     --yt-simplify-sidebar-about-visibility: hidden;
@@ -291,7 +231,7 @@ div#movie_player button.ytp-size-button:not(:empty) {
 div#movie_player button.ytp-remote-button:not([aria-expanded="false"]):not(:empty) {
     display: var(--yt-simplify-remote-display) !important;
     visibility: var(--yt-simplify-remote-visibility) !important;
-    pointer-events: var(--yt-simplify-prremoteev-pointer-events) !important;
+    pointer-events: var(--yt-simplify-remote-pointer-events) !important;
 }
 
 div#movie_player button.ytp-fullscreen-button:not(:empty) {
@@ -366,166 +306,55 @@ tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/"]) {
     pointer-events: var(--yt-simplify-sidebar-home-shorts-section-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/"]) {
+tp-yt-app-drawer div#items > ytd-guide-entry-renderer:has(a#endpoint[href="/"]) {
     display: var(--yt-simplify-sidebar-home-display) !important;
     visibility: var(--yt-simplify-sidebar-home-visibility) !important;
     pointer-events: var(--yt-simplify-sidebar-home-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/"]) ytd-guide-entry-renderer:has(a#endpoint:not([href="/"])) {
+tp-yt-app-drawer div#items > ytd-guide-entry-renderer:has(a#endpoint:not([href])):not(:has(button#expander-collapser-button)) {
     display: var(--yt-simplify-sidebar-shorts-display) !important;
     visibility: var(--yt-simplify-sidebar-shorts-visibility) !important;
     pointer-events: var(--yt-simplify-sidebar-shorts-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/subscriptions"]) {
-    display: var(--yt-simplify-sidebar-subscriptions-section-display) !important;
-    visibility: var(--yt-simplify-sidebar-subscriptions-section-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-subscriptions-section-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/feed/subscriptions"]) {
-    display: var(--yt-simplify-sidebar-subscriptions-display) !important;
-    visibility: var(--yt-simplify-sidebar-subscriptions-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-subscriptions-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/subscriptions"]) ytd-guide-entry-renderer:has(a#endpoint[href^="/@"]) {
-    display: var(--yt-simplify-sidebar-subscriptions-channels-display);
-    visibility: var(--yt-simplify-sidebar-subscriptions-channels-visibility);
-    pointer-events: var(--yt-simplify-sidebar-subscriptions-channels-pointer-events);
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/subscriptions"]) ytd-guide-entry-renderer:has(a#endpoint[href^="/channel/"]) {
-    display: var(--yt-simplify-sidebar-subscriptions-channels-display);
-    visibility: var(--yt-simplify-sidebar-subscriptions-channels-visibility);
-    pointer-events: var(--yt-simplify-sidebar-subscriptions-channels-pointer-events);
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/subscriptions"]) ytd-guide-entry-renderer:has(a#endpoint[href^="/c/"]) {
-    display: var(--yt-simplify-sidebar-subscriptions-channels-display);
-    visibility: var(--yt-simplify-sidebar-subscriptions-channels-visibility);
-    pointer-events: var(--yt-simplify-sidebar-subscriptions-channels-pointer-events);
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/subscriptions"]) ytd-guide-entry-renderer:has(a#endpoint[href^="/user/"]) {
-    display: var(--yt-simplify-sidebar-subscriptions-channels-display);
-    visibility: var(--yt-simplify-sidebar-subscriptions-channels-visibility);
-    pointer-events: var(--yt-simplify-sidebar-subscriptions-channels-pointer-events);
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/subscriptions"]) ytd-guide-entry-renderer#expander-item:not([aria-expanded]),
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/subscriptions"]) ytd-guide-entry-renderer#expander-item[aria-expanded="false"],
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/subscriptions"]) ytd-guide-entry-renderer#collapser-item[aria-expanded="true"] {
-    display: var(--yt-simplify-sidebar-subscriptions-channels-display);
-    visibility: var(--yt-simplify-sidebar-subscriptions-channels-visibility);
-    pointer-events: var(--yt-simplify-sidebar-subscriptions-channels-pointer-events);
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/feed/you"]) {
+tp-yt-app-drawer div#items > ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/you"]) {
     display: var(--yt-simplify-sidebar-library-section-display) !important;
     visibility: var(--yt-simplify-sidebar-library-section-visibility) !important;
     pointer-events: var(--yt-simplify-sidebar-library-section-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/feed/you"]) {
-    display: var(--yt-simplify-sidebar-library-display) !important;
-    visibility: var(--yt-simplify-sidebar-library-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-library-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href^="/@"]):has(tp-yt-paper-item > yt-icon:first-child svg) {
-    display: var(--yt-simplify-sidebar-channel-display) !important;
-    visibility: var(--yt-simplify-sidebar-channel-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-channel-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/feed/history"]) {
+tp-yt-app-drawer div#items > ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/you"]) ytd-guide-entry-renderer:has(a#endpoint[href="/feed/history"]) {
     display: var(--yt-simplify-sidebar-history-display) !important;
     visibility: var(--yt-simplify-sidebar-history-visibility) !important;
     pointer-events: var(--yt-simplify-sidebar-history-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/feed/playlists"]) {
+tp-yt-app-drawer div#items > ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/you"]) ytd-guide-entry-renderer:has(a#endpoint[href="/feed/playlists"]) {
     display: var(--yt-simplify-sidebar-playlists-display) !important;
     visibility: var(--yt-simplify-sidebar-playlists-visibility) !important;
     pointer-events: var(--yt-simplify-sidebar-playlists-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/playlist?list=WL"]) {
+tp-yt-app-drawer div#items > ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/you"]) ytd-guide-entry-renderer:has(a#endpoint[href="/playlist?list=WL"]) {
     display: var(--yt-simplify-sidebar-watch-later-display) !important;
     visibility: var(--yt-simplify-sidebar-watch-later-visibility) !important;
     pointer-events: var(--yt-simplify-sidebar-watch-later-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/playlist?list=LL"]) {
-    display: var(--yt-simplify-sidebar-liked-videos-display) !important;
-    visibility: var(--yt-simplify-sidebar-liked-videos-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-liked-videos-pointer-events) !important;
+tp-yt-app-drawer div#items > ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/subscriptions"]) {
+    display: var(--yt-simplify-sidebar-subscriptions-section-display) !important;
+    visibility: var(--yt-simplify-sidebar-subscriptions-section-visibility) !important;
+    pointer-events: var(--yt-simplify-sidebar-subscriptions-section-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href^="https://studio.youtube.com/channel/"]) {
-    display: var(--yt-simplify-sidebar-your-videos-display) !important;
-    visibility: var(--yt-simplify-sidebar-your-videos-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-your-videos-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/feed/downloads"]) {
-    display: var(--yt-simplify-sidebar-downloads-display) !important;
-    visibility: var(--yt-simplify-sidebar-downloads-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-downloads-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/feed/podcasts"]) {
-    display: var(--yt-simplify-sidebar-podcasts-display) !important;
-    visibility: var(--yt-simplify-sidebar-podcasts-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-podcasts-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/feed/clips"]) {
-    display: var(--yt-simplify-sidebar-clips-display) !important;
-    visibility: var(--yt-simplify-sidebar-clips-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-clips-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:not(:has(a#endpoint[href="/feed/subscriptions"])):not(:has(a#endpoint[href="/feed/you"])):has(ytd-guide-entry-renderer#expander-item),
-tp-yt-app-drawer ytd-guide-section-renderer:not(:has(a#endpoint[href="/feed/subscriptions"])):not(:has(a#endpoint[href="/feed/you"])):has(ytd-guide-entry-renderer#collapser-item) {
-    display: var(--yt-simplify-sidebar-explore-section-display) !important;
-    visibility: var(--yt-simplify-sidebar-explore-section-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-explore-section-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href="/premium"]) {
+tp-yt-app-drawer div#items > ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/premium"]) {
     display: var(--yt-simplify-sidebar-more-from-youtube-section-display) !important;
     visibility: var(--yt-simplify-sidebar-more-from-youtube-section-visibility) !important;
     pointer-events: var(--yt-simplify-sidebar-more-from-youtube-section-pointer-events) !important;
 }
 
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="/premium"]) {
-    display: var(--yt-simplify-sidebar-youtube-premium-display) !important;
-    visibility: var(--yt-simplify-sidebar-youtube-premium-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-youtube-premium-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href="https://music.youtube.com/"]) {
-    display: var(--yt-simplify-sidebar-youtube-music-display) !important;
-    visibility: var(--yt-simplify-sidebar-youtube-music-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-youtube-music-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-entry-renderer:has(a#endpoint[href^="https://www.youtubekids.com/"]) {
-    display: var(--yt-simplify-sidebar-youtube-kids-display) !important;
-    visibility: var(--yt-simplify-sidebar-youtube-kids-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-youtube-kids-pointer-events) !important;
-}
-
-tp-yt-app-drawer ytd-guide-section-renderer:has(a#endpoint[href^="/reporthistory"]) {
-    display: var(--yt-simplify-sidebar-report-history-display) !important;
-    visibility: var(--yt-simplify-sidebar-report-history-visibility) !important;
-    pointer-events: var(--yt-simplify-sidebar-report-history-pointer-events) !important;
-}
-
-tp-yt-app-drawer #footer {
+tp-yt-app-drawer div#guide-inner-content div#footer {
     display: var(--yt-simplify-sidebar-about-display) !important;
     visibility: var(--yt-simplify-sidebar-about-visibility) !important;
     pointer-events: var(--yt-simplify-sidebar-about-pointer-events) !important;
