@@ -96,10 +96,6 @@ function main(common) {
             document.documentElement.style.setProperty('--yt-simplify-account-visibility', common.value(data.account_enabled, common.default_account_enabled) ? 'unset' : 'hidden');
             document.documentElement.style.setProperty('--yt-simplify-account-pointer-events', common.value(data.account_enabled, common.default_account_enabled) ? 'unset' : 'none');
 
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-home-shorts-section-display', common.value(data.sidebar_home_shorts_section_enabled, common.default_sidebar_home_shorts_section_enabled) ? 'block' : 'none');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-home-shorts-section-visibility', common.value(data.sidebar_home_shorts_section_enabled, common.default_sidebar_home_shorts_section_enabled) ? 'unset' : 'hidden');
-            document.documentElement.style.setProperty('--yt-simplify-sidebar-home-shorts-section-pointer-events', common.value(data.sidebar_home_shorts_section_enabled, common.default_sidebar_home_shorts_section_enabled) ? 'unset' : 'none');
-
             document.documentElement.style.setProperty('--yt-simplify-sidebar-home-display', common.value(data.sidebar_home_enabled, common.default_sidebar_home_enabled) ? 'block' : 'none');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-home-visibility', common.value(data.sidebar_home_enabled, common.default_sidebar_home_enabled) ? 'unset' : 'hidden');
             document.documentElement.style.setProperty('--yt-simplify-sidebar-home-pointer-events', common.value(data.sidebar_home_enabled, common.default_sidebar_home_enabled) ? 'unset' : 'none');

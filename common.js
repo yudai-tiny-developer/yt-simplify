@@ -9,7 +9,6 @@ export const storage = [
     'autonav_enabled',
     'subtitles_enabled',
     'settings_enabled',
-    'miniplayer_enabled',
     'pip_enabled',
     'size_enabled',
     'remote_enabled',
@@ -26,34 +25,17 @@ export const storage = [
     'notifications_enabled',
     'account_enabled',
 
-    'sidebar_home_shorts_section_enabled',
     'sidebar_home_enabled',
     'sidebar_shorts_enabled',
 
     'sidebar_subscriptions_section_enabled',
-    'sidebar_subscriptions_enabled',
-    'sidebar_subscriptions_channels_enabled',
 
     'sidebar_library_section_enabled',
-    'sidebar_library_enabled',
-    'sidebar_channel_enabled',
     'sidebar_history_enabled',
     'sidebar_playlists_enabled',
     'sidebar_watch_later_enabled',
-    'sidebar_liked_videos_enabled',
-    'sidebar_your_videos_enabled',
-    'sidebar_downloads_enabled',
-    'sidebar_podcasts_enabled',
-    'sidebar_clips_enabled',
-
-    'sidebar_explore_section_enabled',
 
     'sidebar_more_from_youtube_section_enabled',
-    'sidebar_youtube_premium_enabled',
-    'sidebar_youtube_music_enabled',
-    'sidebar_youtube_kids_enabled',
-
-    'sidebar_report_history_enabled',
 
     'sidebar_about_enabled',
 ];
@@ -68,7 +50,6 @@ export const default_chapter_enabled = true;
 export const default_autonav_enabled = false;
 export const default_subtitles_enabled = false;
 export const default_settings_enabled = true;
-export const default_miniplayer_enabled = false;
 export const default_pip_enabled = false;
 export const default_size_enabled = false;
 export const default_remote_enabled = false;
@@ -85,34 +66,17 @@ export const default_create_enabled = true;
 export const default_notifications_enabled = true;
 export const default_account_enabled = true;
 
-export const default_sidebar_home_shorts_section_enabled = true;
 export const default_sidebar_home_enabled = true;
 export const default_sidebar_shorts_enabled = true;
 
 export const default_sidebar_subscriptions_section_enabled = true;
-export const default_sidebar_subscriptions_enabled = true;
-export const default_sidebar_subscriptions_channels_enabled = true;
 
 export const default_sidebar_library_section_enabled = true;
-export const default_sidebar_library_enabled = true;
-export const default_sidebar_channel_enabled = true;
 export const default_sidebar_history_enabled = true;
 export const default_sidebar_playlists_enabled = true;
 export const default_sidebar_watch_later_enabled = true;
-export const default_sidebar_liked_videos_enabled = true;
-export const default_sidebar_your_videos_enabled = true;
-export const default_sidebar_downloads_enabled = true;
-export const default_sidebar_podcasts_enabled = true;
-export const default_sidebar_clips_enabled = true;
-
-export const default_sidebar_explore_section_enabled = true;
 
 export const default_sidebar_more_from_youtube_section_enabled = true;
-export const default_sidebar_youtube_premium_enabled = true;
-export const default_sidebar_youtube_music_enabled = true;
-export const default_sidebar_youtube_kids_enabled = true;
-
-export const default_sidebar_report_history_enabled = true;
 
 export const default_sidebar_about_enabled = true;
 
@@ -127,7 +91,6 @@ export const label = {
     autonav: chrome.i18n.getMessage('autonav'),
     subtitles: chrome.i18n.getMessage('subtitles'),
     settings: chrome.i18n.getMessage('settings'),
-    miniplayer: chrome.i18n.getMessage('miniplayer'),
     pip: chrome.i18n.getMessage('pip'),
     size: chrome.i18n.getMessage('size'),
     remote: chrome.i18n.getMessage('remote'),
@@ -144,34 +107,17 @@ export const label = {
     notifications: chrome.i18n.getMessage('notifications'),
     account: chrome.i18n.getMessage('account'),
 
-    sidebar_home_shorts_section: chrome.i18n.getMessage('sidebar_home_shorts_section'),
     sidebar_home: chrome.i18n.getMessage('sidebar_home'),
     sidebar_shorts: chrome.i18n.getMessage('sidebar_shorts'),
 
     sidebar_subscriptions_section: chrome.i18n.getMessage('sidebar_subscriptions_section'),
-    sidebar_subscriptions: chrome.i18n.getMessage('sidebar_subscriptions'),
-    sidebar_subscriptions_channels: chrome.i18n.getMessage('sidebar_subscriptions_channels'),
 
     sidebar_library_section: chrome.i18n.getMessage('sidebar_library_section'),
-    sidebar_library: chrome.i18n.getMessage('sidebar_library'),
-    sidebar_channel: chrome.i18n.getMessage('sidebar_channel'),
     sidebar_history: chrome.i18n.getMessage('sidebar_history'),
     sidebar_playlists: chrome.i18n.getMessage('sidebar_playlists'),
     sidebar_watch_later: chrome.i18n.getMessage('sidebar_watch_later'),
-    sidebar_liked_videos: chrome.i18n.getMessage('sidebar_liked_videos'),
-    sidebar_your_videos: chrome.i18n.getMessage('sidebar_your_videos'),
-    sidebar_downloads: chrome.i18n.getMessage('sidebar_downloads'),
-    sidebar_podcasts: chrome.i18n.getMessage('sidebar_podcasts'),
-    sidebar_clips: chrome.i18n.getMessage('sidebar_clips'),
-
-    sidebar_explore_section: chrome.i18n.getMessage('sidebar_explore_section'),
 
     sidebar_more_from_youtube_section: chrome.i18n.getMessage('sidebar_more_from_youtube_section'),
-    sidebar_youtube_premium: chrome.i18n.getMessage('sidebar_youtube_premium'),
-    sidebar_youtube_music: chrome.i18n.getMessage('sidebar_youtube_music'),
-    sidebar_youtube_kids: chrome.i18n.getMessage('sidebar_youtube_kids'),
-
-    sidebar_report_history: chrome.i18n.getMessage('sidebar_report_history'),
 
     sidebar_about: chrome.i18n.getMessage('sidebar_about'),
 };
